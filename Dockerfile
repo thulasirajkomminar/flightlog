@@ -1,5 +1,5 @@
 # Build frontend
-FROM node:26.13.1-alpine AS frontend-builder
+FROM node:26.14.0-alpine AS frontend-builder
 
 RUN npm install -g pnpm
 
