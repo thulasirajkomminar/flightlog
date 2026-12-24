@@ -69,7 +69,7 @@ jobs:
       - uses: actions/checkout@v7
 
       - name: cspell
-        uses: streetsidesoftware/cspell-action@v9
+        uses: streetsidesoftware/cspell-action@v10
         with:
           config: docs/.cspell.json
           files: docs/content/**/*.md
