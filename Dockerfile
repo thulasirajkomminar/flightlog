@@ -30,7 +30,7 @@ ARG VERSION=dev
 RUN CGO_ENABLED=1 GOOS=linux go build -ldflags "-s -w -X main.version=${VERSION}" -o main ./cmd/api
 
 # Final stage
-FROM alpine:3.24
+FROM alpine:3.25
 
 # su-exec lets the entrypoint drop from root to the unprivileged user.
 RUN apk --no-cache add ca-certificates tzdata su-exec \
